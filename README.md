@@ -99,3 +99,42 @@ flowchart TD
 - Functional testing
 - Software architecture
 - Git version control
+
+
+## Application Screenshots
+
+
+#### Login Screen
+Provides a centralized login interface for students and IT technicians. Users are directed to their respective dashboards based on their assigned roles.
+
+![Login Screen](screenshots/login.png)
+
+### Student Interface
+
+#### Student Dashboard
+Allows students to create support tickets, view existing requests, and log out of the application.
+
+![Student Dashboard](screenshots/student-dashboard.png)
+
+#### Create Support Ticket
+Students can submit technical support requests by providing a ticket title, category, priority, and description.
+
+![Create Ticket](screenshots/create-ticket.png)
+
+#### View Support Tickets
+Students can view their submitted tickets and track their current statuses, including Open, In Progress, and Resolved.
+
+![Student Tickets](screenshots/student-tickets.png)
+
+### IT Technician Interface
+
+#### Technician Dashboard
+Provides IT technicians with access to the ticket management interface.
+
+![Technician Dashboard](screenshots/technician-dashboard.png)
+
+#### Manage Student Tickets
+Technicians can review submitted support tickets, identify ticket priorities and categories, and update ticket statuses throughout the support process.
+
+![Manage Tickets](screenshots/manage-tickets.png)
+

@@ -107,7 +107,7 @@ flowchart TD
 #### Login Screen
 Provides a centralized login interface for students and IT technicians. Users are directed to their respective dashboards based on their assigned roles.
 
-![Login Screen](screenshots/login.png)
+![Login Screen](screenshots/login-screen.png)
 
 ### Student Interface
 
